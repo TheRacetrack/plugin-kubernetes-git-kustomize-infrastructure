@@ -1,0 +1,6 @@
+name: kubernetes-git-kustomize
+version: 1.0.0
+url: https://https://git.erst.dk/kubernilla/racetrack/plugin-git-kustomize-k8s-infrastucture
+category: 'infrastructure'
+components:
+  - 'lifecycle'
